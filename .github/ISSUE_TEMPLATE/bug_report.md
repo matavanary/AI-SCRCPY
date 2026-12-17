@@ -9,12 +9,12 @@ assignees: ''
 
 _Please read the [prerequisites] to run scrcpy._
 
-[prerequisites]: https://github.com/Genymobile/scrcpy#prerequisites
+[prerequisites]: https://github.com/matavanary/AI-SCRCPY#prerequisites
 
 _Also read the [FAQ] and check if your [issue][issues] already exists._
 
-[FAQ]: https://github.com/Genymobile/scrcpy/blob/master/FAQ.md
-[issues]: https://github.com/Genymobile/scrcpy/issues
+[FAQ]: https://github.com/matavanary/AI-SCRCPY/blob/master/FAQ.md
+[issues]: https://github.com/matavanary/AI-SCRCPY/issues
 
 ## Environment
 

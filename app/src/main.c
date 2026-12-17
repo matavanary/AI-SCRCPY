@@ -34,7 +34,7 @@ main_scrcpy(int argc, char *argv[]) {
 #endif
 
     printf("scrcpy " SCRCPY_VERSION
-           " <https://github.com/Genymobile/scrcpy>\n");
+           " <https://github.com/matavanary/AI-SCRCPY>\n");
 
     // Configure logs before parsing the arguments, which may log messages
     sc_log_configure();

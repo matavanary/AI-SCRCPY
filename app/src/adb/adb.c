@@ -563,7 +563,7 @@ sc_adb_device_check_state(struct sc_adb_device *device,
         sc_adb_devices_log(SC_LOG_LEVEL_ERROR, devices, count);
         LOGE("A popup should open on the device to request authorization.");
         LOGE("Check the FAQ: "
-             "<https://github.com/Genymobile/scrcpy/blob/master/FAQ.md>");
+             "<https://github.com/matavanary/AI-SCRCPY/blob/master/FAQ.md>");
     } else {
         LOGE("Device could not be connected (state=%s)", state);
     }

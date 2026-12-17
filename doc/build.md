@@ -192,7 +192,7 @@ See [pierlon/scrcpy-docker](https://github.com/pierlon/scrcpy-docker).
 **As a non-root user**, clone the project:
 
 ```bash
-git clone https://github.com/Genymobile/scrcpy
+git clone https://github.com/matavanary/AI-SCRCPY
 cd scrcpy
 ```
 

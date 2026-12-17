@@ -47,7 +47,7 @@ Then clone the repo and execute the installation script
 ([source](/install_release.sh)):
 
 ```bash
-git clone https://github.com/Genymobile/scrcpy
+git clone https://github.com/matavanary/AI-SCRCPY
 cd scrcpy
 ./install_release.sh
 ```
