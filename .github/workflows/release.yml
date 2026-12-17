@@ -672,8 +672,44 @@ jobs:
 
       - name: Create GitHub Release
         run: |
+          cat << 'EOF' > release_notes.md
+          ## 🇹🇭 ภาษาไทย
+
+          **AI-SCRCPY ${{ github.ref_name }}** — แอปพลิเคชันสำหรับสะท้อนหน้าจอและควบคุมอุปกรณ์ Android (ทั้งภาพและเสียง) ผ่าน USB หรือ TCP/IP โดยไม่ต้อง root และไม่ต้องติดตั้งแอปเพิ่มเติมบนอุปกรณ์ พัฒนาต่อยอดจาก [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) (Apache-2.0)
+
+          ### จุดเด่นและความสามารถหลัก
+          - **ภาพและเสียงคุณภาพสูง:** รองรับ 30–120fps, ความละเอียด 1920×1080 ขึ้นไป, ความหน่วงต่ำ (~35–70ms) และส่งเสียงจาก Android 11+
+          - **ควบคุมครบครัน:** คีย์บอร์ด, เมาส์ (HID), เกมแพด, โหมด OTG และคัดลอก-วางข้ามเครื่องได้สองทิศทาง
+          - **ฟีเจอร์เพิ่มเติม:** บันทึกหน้าจอ/เสียง, Virtual Display, สะท้อนภาพขณะปิดหน้าจอเครื่อง และใช้กล้องมือถือเป็นเว็บแคม (V4L2 บน Linux)
+
+          ### วิธีติดตั้งและตรวจสอบไฟล์
+          1. ดาวน์โหลดไฟล์ที่ตรงกับระบบปฏิบัติการของคุณจากรายการ **Assets** ด้านล่าง (`win64` / `win32` / `winarm64`, `linux-x86_64`, `macos-aarch64` / `macos-x86_64`)
+          2. ตรวจสอบความถูกต้องของไฟล์ด้วย `SHA256SUMS.txt` (ถ้ามี)
+          3. แตกไฟล์แล้วดูคู่มือการใช้งานเพิ่มเติมได้ที่ [README (ภาษาไทย)](https://github.com/${{ github.repository }}/blob/main/README.md)
+
+          ---
+
+          ## 🇬🇧 English
+
+          **AI-SCRCPY ${{ github.ref_name }}** — Display and control Android devices (video and audio) connected via USB or TCP/IP without root access or installing an app on the device. Built on [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) (Apache-2.0).
+
+          ### Key Highlights
+          - **High Performance & Low Latency:** 30–120fps, 1920×1080+, ~35–70ms latency, with audio forwarding on Android 11+.
+          - **Full Control:** Keyboard & mouse (HID) simulation, gamepad support, OTG mode, and bidirectional clipboard sync.
+          - **Extra Capabilities:** Screen/audio recording, virtual displays, screen-off mirroring, and camera/webcam (V4L2 on Linux) mirroring.
+
+          ### Installation & Verification
+          1. Download the archive for your platform from **Assets** below (`win64` / `win32` / `winarm64`, `linux-x86_64`, `macos-aarch64` / `macos-x86_64`).
+          2. Verify file integrity against `SHA256SUMS.txt` (when included).
+          3. Extract and refer to [README (English)](https://github.com/${{ github.repository }}/blob/main/README_EN.md) for usage instructions.
+
+          ---
+
+          **License:** [Apache-2.0](https://github.com/${{ github.repository }}/blob/main/LICENSE)
+          EOF
+
           gh release create "${{ github.ref_name }}" release/output/* \
             --repo "${{ github.repository }}" \
             --verify-tag \
             --title "AI-SCRCPY ${{ github.ref_name }}" \
-            --notes "Based on Genymobile/scrcpy (Apache-2.0)."
+            --notes-file release_notes.md
