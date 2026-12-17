@@ -652,3 +652,28 @@ jobs:
         with:
           name: scrcpy-release-${{ env.VERSION }}
           path: release/output
+
+  publish:
+    # Publish a GitHub Release when run on a tag (e.g. v5.1)
+    if: startsWith(github.ref, 'refs/tags/')
+    needs:
+      - release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Download release artifacts
+        uses: actions/download-artifact@v8
+        with:
+          name: scrcpy-release-${{ env.VERSION }}
+          path: release/output/
+
+      - name: Create GitHub Release
+        run: |
+          gh release create "${{ github.ref_name }}" release/output/* \
+            --repo "${{ github.repository }}" \
+            --verify-tag \
+            --title "AI-SCRCPY ${{ github.ref_name }}" \
+            --notes "Based on Genymobile/scrcpy (Apache-2.0)."

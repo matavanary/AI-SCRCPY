@@ -13,10 +13,10 @@ Download the [latest release]:
  - [`scrcpy-winarm64-v5.1.zip`][direct-winarm64] (ARM 64-bit)  
    <sub>SHA-256: `d8ef91552640f896fd79a8d09e0ed7b8dac7fc43263e26e4203b680c7a287ddc`</sub>
 
-[latest release]: https://github.com/Genymobile/scrcpy/releases/latest
-[direct-win64]: https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win64-v5.1.zip
-[direct-win32]: https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-win32-v5.1.zip
-[direct-winarm64]: https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-winarm64-v5.1.zip
+[latest release]: https://github.com/matavanary/AI-SCRCPY/releases/latest
+[direct-win64]: https://github.com/matavanary/AI-SCRCPY/releases/download/v5.1/scrcpy-win64-v5.1.zip
+[direct-win32]: https://github.com/matavanary/AI-SCRCPY/releases/download/v5.1/scrcpy-win32-v5.1.zip
+[direct-winarm64]: https://github.com/matavanary/AI-SCRCPY/releases/download/v5.1/scrcpy-winarm64-v5.1.zip
 
 and extract it.
 

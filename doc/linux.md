@@ -9,8 +9,8 @@ Download a static build of the [latest release]:
  - [`scrcpy-linux-x86_64-v5.1.tar.gz`][direct-linux-x86_64] (x86_64)  
    <sub>SHA-256: `2baf9aa7ce484f23fea9acde48dc9d339a271c04ba36df301a6741ffa96e769e`</sub>
 
-[latest release]: https://github.com/Genymobile/scrcpy/releases/latest
-[direct-linux-x86_64]: https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-linux-x86_64-v5.1.tar.gz
+[latest release]: https://github.com/matavanary/AI-SCRCPY/releases/latest
+[direct-linux-x86_64]: https://github.com/matavanary/AI-SCRCPY/releases/download/v5.1/scrcpy-linux-x86_64-v5.1.tar.gz
 
 and extract it.
 

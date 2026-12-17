@@ -11,9 +11,9 @@ Download a static build of the [latest release]:
  - [`scrcpy-macos-x86_64-v5.1.tar.gz`][direct-macos-x86_64] (x86_64)  
    <sub>SHA-256: `54a6b3184c72d6fb1a0dda7cb1f38cc6c83ea76f1d8d5ff221fe1a6870a2af93`</sub>
 
-[latest release]: https://github.com/Genymobile/scrcpy/releases/latest
-[direct-macos-aarch64]: https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-macos-aarch64-v5.1.tar.gz
-[direct-macos-x86_64]: https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-macos-x86_64-v5.1.tar.gz
+[latest release]: https://github.com/matavanary/AI-SCRCPY/releases/latest
+[direct-macos-aarch64]: https://github.com/matavanary/AI-SCRCPY/releases/download/v5.1/scrcpy-macos-aarch64-v5.1.tar.gz
+[direct-macos-x86_64]: https://github.com/matavanary/AI-SCRCPY/releases/download/v5.1/scrcpy-macos-x86_64-v5.1.tar.gz
 
 and extract it.
 

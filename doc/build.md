@@ -240,7 +240,7 @@ install` must be run as root)._
  - [`scrcpy-server-v5.1`][direct-scrcpy-server]  
    <sub>SHA-256: `7adb82c9634e015df3b34d7eef44a2a0fde4cd2a5d302a886e438e47f15c1739`</sub>
 
-[direct-scrcpy-server]: https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-server-v5.1
+[direct-scrcpy-server]: https://github.com/matavanary/AI-SCRCPY/releases/download/v5.1/scrcpy-server-v5.1
 
 Download the prebuilt server somewhere, and specify its path during the Meson
 configuration:
